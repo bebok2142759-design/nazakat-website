@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VELORA — Coffee Atelier</title>
+<meta name="description" content="VELORA premium coffee atelier — specialty coffee, pastries and slow mornings.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="loader"><div class="loaderLogo">V</div><div>VELORA COFFEE ATELIER</div><small>ROASTING YOUR EXPERIENCE</small><span class="loadbar"></span></div>
+<div class="noise"></div><div class="cursor"></div><div class="cursor2"></div>
+
+<header>
+<a href="#home" class="brand"><i>V</i><span>VELORA<small>COFFEE ATELIER</small></span></a>
+<nav><a href="#story">Story</a><a href="#menu">Menu</a><a href="#craft">Craft</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a></nav>
+<div class="headBtns"><button id="mode">◐</button><button id="openCart">Bag <b id="count">0</b></button><button id="mobile">☰</button></div>
+</header>
+
+<main>
+<section id="home" class="hero">
+<div class="heroCopy reveal"><p class="tag">SPECIALTY COFFEE · EST. 2018</p><h1>Slow mornings.<br><em>Beautiful coffee.</em></h1>
+<p class="intro">A cinematic coffee house for people who appreciate the little things — carefully sourced beans, handmade pastries, warm light and one more chapter.</p>
+<div class="heroBtns"><a class="btn" href="#menu">Explore the menu <b>↗</b></a><a class="textBtn" href="#story">Discover Velora</a></div>
+<div class="miniStats"><div><b data-count="12">0</b><span>ORIGINS</span></div><div><b data-count="4.9">0</b><span>GUEST RATING</span></div><div><b data-count="24">0</b><span>HR FRESH</span></div></div></div>
+<div class="heroMedia reveal"><div class="heroPhoto"><img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1600&q=90"></div><div class="orbit">SCROLL<br><b>↓</b></div><div class="floating"><small>HOUSE ROAST 01</small><strong>Velora No. 01</strong><span>Chocolate · Caramel · Hazelnut</span></div></div>
+</section>
+
+<div class="marquee"><div>ROASTED WITH INTENTION ✦ SERVED WITH WARMTH ✦ MADE FOR SLOW MORNINGS ✦ STAY A LITTLE LONGER ✦ ROASTED WITH INTENTION ✦ SERVED WITH WARMTH ✦</div></div>
+
+<section id="story" class="story reveal">
+<div><p class="tag">THE VELORA WAY</p><h2>We make room<br>for <em>slow.</em></h2></div>
+<div class="storyText"><p class="big">Good coffee isn't rushed. Neither should your morning be.</p><p>We work with small farms and thoughtful producers, roast in tiny batches and build drinks around clarity, balance and comfort. Every cup has a beginning, a middle and a little aftertaste worth remembering.</p><div class="signature">V</div><span>Made thoughtfully, served warmly.</span></div>
+</section>
+
+<section class="splitVisual reveal">
+<div class="featureImage"><img src="https://images.unsplash.com/photo-1511081692775-05d0f180a065?auto=format&fit=crop&w=1500&q=90"><div class="caption"><small>01 · THE RITUAL</small><h3>Made slowly.<br><em>Served beautifully.</em></h3></div></div>
+<div class="stack">
+<div><img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=900&q=90"><span>02 · THE SPACE</span><h3>Stay a little longer.</h3></div>
+<div><img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=900&q=90"><span>03 · THE BEANS</span><h3>Origin matters.</h3></div>
+</div>
+</section>
+
+<section id="menu" class="menu">
+<div class="sectionTop reveal"><div><p class="tag">THE MENU</p><h2>Find your<br><em>favourite.</em></h2></div><div class="menuInfo"><p>Signature coffee, cold pours and fresh plates designed around the day.</p><div class="filters"><button class="active" data-f="all">All</button><button data-f="coffee">Coffee</button><button data-f="cold">Cold</button><button data-f="food">Food</button></div></div></div>
+<div class="cards">
+<article class="product reveal" data-cat="coffee" data-name="Velora Black" data-price="650"><div class="pic"><img src="https://images.unsplash.com/photo-1494314671902-399b18174975?auto=format&fit=crop&w=900&q=90"><label>BESTSELLER</label></div><div class="pbody"><small>01 · SIGNATURE</small><h3>Velora Black</h3><p>Espresso · cacao · toasted almond</p><footer><b>Rs. 650</b><button class="add">ADD +</button></footer></div></article>
+<article class="product reveal" data-cat="coffee" data-name="Silk Latte" data-price="780"><div class="pic"><img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=900&q=90"></div><div class="pbody"><small>02 · MILK COFFEE</small><h3>Silk Latte</h3><p>Double espresso · steamed milk · honey</p><footer><b>Rs. 780</b><button class="add">ADD +</button></footer></div></article>
+<article class="product reveal" data-cat="cold" data-name="Cold Bloom" data-price="850"><div class="pic"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=90"></div><div class="pbody"><small>03 · COLD</small><h3>Cold Bloom</h3><p>Cold brew · orange · vanilla</p><footer><b>Rs. 850</b><button class="add">ADD +</button></footer></div></article>
+<article class="product reveal" data-cat="food" data-name="Almond Croissant" data-price="720"><div class="pic"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=90"></div><div class="pbody"><small>04 · BAKED DAILY</small><h3>Almond Croissant</h3><p>Buttery layers · almond cream · sugar</p><footer><b>Rs. 720</b><button class="add">ADD +</button></footer></div></article>
+<article class="product reveal" data-cat="coffee" data-name="Mocha Noir" data-price="900"><div class="pic"><img src="https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?auto=format&fit=crop&w=900&q=90"></div><div class="pbody"><small>05 · CHOCOLATE</small><h3>Mocha Noir</h3><p>Dark chocolate · espresso · velvet milk</p><footer><b>Rs. 900</b><button class="add">ADD +</button></footer></div></article>
+<article class="product reveal" data-cat="food" data-name="Morning Toast" data-price="820"><div class="pic"><img src="https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?auto=format&fit=crop&w=900&q=90"></div><div class="pbody"><small>06 · BREAKFAST</small><h3>Morning Toast</h3><p>Sourdough · avocado · herbs · lemon</p><footer><b>Rs. 820</b><button class="add">ADD +</button></footer></div></article>
+</div>
+</section>
+
+<section id="craft" class="craft reveal"><div class="craftPhoto"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1500&q=90"><div class="stamp">SMALL<br>BATCH<br>ROASTED</div></div><div class="craftText"><p class="tag">THE CRAFT</p><h2>From bean<br>to <em>beautiful.</em></h2><p>Our baristas obsess over extraction, temperature and texture so you don't have to. Every recipe is tested, tasted and refined until it feels effortless.</p><div class="steps"><div><b>01</b><span><strong>SOURCE</strong><small>Expressive lots from thoughtful farms.</small></span></div><div><b>02</b><span><strong>ROAST</strong><small>Small batches, gentle development.</small></span></div><div><b>03</b><span><strong>POUR</strong><small>Precise recipes, human touch.</small></span></div></div></div></section>
+
+<section class="experience reveal"><div><p class="tag">A DAY AT VELORA</p><h2>Every hour has<br><em>a flavour.</em></h2><div class="hours"><div><b>07:00</b><span>Doors open · first pour</span></div><div><b>10:30</b><span>Fresh pastries arrive</span></div><div><b>14:00</b><span>Cold Bloom hour</span></div><div><b>18:30</b><span>Golden hour at the bar</span></div><div><b>22:00</b><span>Last call · lights low</span></div></div></div><div class="experiencePhoto"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1400&q=90"><div class="photoNote">YOUR TABLE<br><em>is waiting.</em></div></div></section>
+
+<section id="gallery" class="gallery reveal"><div class="sectionTop"><div><p class="tag">INSIDE VELORA</p><h2>A place for<br><em>good things.</em></h2></div><p>Light, texture, music and coffee — designed to make ordinary afternoons feel special.</p></div><div class="galleryRail">
+<img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1200&q=90"><img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=1200&q=90"><img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1200&q=90"><img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=1200&q=90">
+</div></section>
+
+<section class="quote reveal"><small>THE VELORA NOTE · 04</small><blockquote>“There is a moment between the first sip and the first thought. We made Velora for that moment.”</blockquote><span>— THE VELORA TEAM</span></section>
+
+<section class="reviews reveal"><p class="tag">GUEST NOTES</p><h2>Loved by people<br><em>who love coffee.</em></h2><div class="reviewGrid"><article><b>★★★★★</b><p>“The kind of café you accidentally spend three hours in.”</p><small>— AYESHA R.</small></article><article><b>★★★★★</b><p>“Beautiful space, excellent coffee and genuinely lovely staff.”</p><small>— HAMZA K.</small></article><article><b>★★★★★</b><p>“Cold Bloom plus almond croissant. Perfect.”</p><small>— SARA M.</small></article></div></section>
+
+<section id="visit" class="visit reveal"><div><p class="tag">COME SAY HELLO</p><h2>Your next favourite<br><em>coffee is waiting.</em></h2><p class="muted">123 Artisan Street · Your City<br>Every day · 7:00 — 22:00<br><br>hello@velora.example</p><div class="socials"><a href="#">Instagram</a><a href="#">TikTok</a><a href="#">Maps</a></div></div>
+<form id="booking"><p class="tag">RESERVATION</p><h3>Save your table.</h3><label>Name<input id="guest" required placeholder="Your name"></label><div class="two"><label>Date<input id="date" required type="date"></label><label>Guests<select><option>2 guests</option><option>3 guests</option><option>4 guests</option><option>5 guests</option></select></label></div><label>Note<textarea placeholder="Anything we should know?"></textarea></label><button class="btn" type="submit">Request a table →</button><p id="formMsg"></p></form></section>
+</main>
+
+<footer><a href="#home" class="brand"><i>V</i><span>VELORA<small>COFFEE ATELIER</small></span></a><span>Specialty coffee, thoughtfully made.</span><small>© 2026 Velora</small></footer>
+
+<div id="cart"><aside><button id="close">×</button><p class="tag">YOUR BAG</p><h2>Good choice.</h2><div id="items"></div><div class="total"><span>Total</span><b id="total">Rs. 0</b></div><button id="checkout" class="btn full">Place order ↗</button></aside></div>
+<div id="toast"></div>
+<script src="script.js"></script>
+</body></html>
